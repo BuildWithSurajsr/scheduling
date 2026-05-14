@@ -1,0 +1,2428 @@
+{
+    "Tali, Aeder": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6013 Advanced Practice I",
+            "SWK 6685 Trauma"
+        ],
+        "Courses": [
+            "SWK 6694 General Studies in Addictions",
+            "SWK 6702 Coping with Loss"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM"
+            ]
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Yoel, Alter": {
+        "Gender": "Both",
+        "Preferred Courses": [
+            "SWK 6132 Philosophical & Ethical Foundations of SWK"
+        ],
+        "Courses": [
+            "SWK 6135 Cultural Diversity",
+            "SWK 6201 Social Welfare and Social Change",
+            "SWK 6003 Generalist Social Work Practice I",
+            "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)",
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6402 Applied Methods in SWK Research",
+            "SWK 6210 Advanced Policy Advocacy"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": [
+                "08:15 PM - 10:15 PM",
+                "08:00 PM - 10:00 PM",
+                "06:00 PM - 08:00 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": 4
+    },
+    "Dovid, Bak": {
+        "Gender": "Both",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6132 Philosophical & Ethical Foundations of SWK",
+            "SWK 6210 Advanced Policy Advocacy",
+            "SWK 6201 Social Welfare and Social Change"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Aviva, Biberfeld": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6111 Psychosocial Pathology",
+            "SWK 6702 Coping with Loss",
+            "SWK 6685 Trauma"
+        ],
+        "Courses": [],
+        "Not available timings": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Julia, Brum": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6704 Social Work Practice with Children",
+            "SWK 6685 Trauma",
+            "SWK 6135 Cultural Diversity",
+            "SWK 6111 Psychosocial Pathology"
+        ],
+        "Courses": [
+            "SWK 6402 Applied Methods in SWK Research",
+            "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Chana, Delman": {
+        "Gender": "F",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6577 Perinatal/Postpartum Mental Health"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "08:15 PM - 10:15 PM",
+                "08:00 PM - 10:00 PM",
+                "06:00 PM - 08:00 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Dvora, Entin": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6702 Coping with Loss"
+        ],
+        "Courses": [
+            "SWK 6577 Perinatal/Postpartum Mental Health"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Chaim, Fried": {
+        "Gender": "M",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6702 Coping with Loss",
+            "SWK 6003 Generalist Social Work Practice I"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Shoshana, Friedman": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6702 Coping with Loss",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6014 Advanced Practice II"
+        ],
+        "Courses": [
+            "SWK 6685 Trauma"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Henchi, Goldberg": {
+        "Gender": "F",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6901 Integrative Thesis/Capstone",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6014 Advanced Practice II"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Mirel, Goldstein": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6111 Psychosocial Pathology"
+        ],
+        "Courses": [
+            "SWK 6685 Trauma"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Naftali, Halpern": {
+        "Gender": "M",
+        "Preferred Courses": [],
+        "Courses": [
+            "Writing Seminar"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": [
+                "08:00 PM - 10:00 PM"
+            ]
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Shaya, Hecht": {
+        "Gender": "F",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6702 Coping with Loss",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6685 Trauma",
+            "SWK 6014 Advanced Practice II",
+            "SWK 6901 Integrative Thesis/Capstone"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": 3
+    },
+    "Glenn, Hirsch": {
+        "Gender": "M",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6111 Psychosocial Pathology"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM",
+                "06:00 PM - 08:00 PM"
+            ],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Mindy, Jacobson": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6111 Psychosocial Pathology",
+            "SWK 6201 Social Welfare and Social Change",
+            "SWK 6135 Cultural Diversity"
+        ],
+        "Courses": [
+            "SWK 6100 HBSE"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Eli, Kaufman": {
+        "Gender": "M",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6685 Trauma"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Tara, Klestzick": {
+        "Gender": "F",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)",
+            "SWK 6702 Coping with Loss",
+            "SWK 6704 Social Work Practice with Children",
+            "SWK 6402 Applied Methods in SWK Research",
+            "SWK 6685 Trauma"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": 3
+    },
+    "Chanoch, Krohn": {
+        "Gender": "M",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6702 Coping with Loss",
+            "SWK 6704 Social Work Practice with Children"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Martin, Lieberman": {
+        "Gender": "M",
+        "Preferred Courses": [
+            "SWK 6685 Trauma"
+        ],
+        "Courses": [
+            "SWK 6135 Cultural Diversity"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": [
+                "08:00 PM - 10:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Yehuda, Mandel": {
+        "Gender": "F",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6901 Integrative Thesis/Capstone",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6014 Advanced Practice II"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Nate, Nagelblatt": {
+        "Gender": "Both",
+        "Preferred Courses": [
+            "SWK 6013 Advanced Practice I"
+        ],
+        "Courses": [
+            "SWK 6694 General Studies in Addictions"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Esther, Nekritz": {
+        "Gender": "F",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6132 Philosophical & Ethical Foundations of SWK",
+            "SWK 6210 Advanced Policy Advocacy",
+            "SWK 6201 Social Welfare and Social Change"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": 2
+    },
+    "Chaim, Neuhoff": {
+        "Gender": "Both",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6132 Philosophical & Ethical Foundations of SWK",
+            "SWK 6704 Social Work Practice with Children"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Batya, Pekar": {
+        "Gender": "F",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6402 Applied Methods in SWK Research",
+            "SWK 6201 Social Welfare and Social Change",
+            "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)",
+            "SWK 6210 Advanced Policy Advocacy"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM",
+                "10:00 AM - 12:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Akiva, Perlman": {
+        "Gender": "Both",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6702 Coping with Loss",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6901 Integrative Thesis/Capstone",
+            "SWK 6694 General Studies in Addictions",
+            "SWK 6014 Advanced Practice II",
+            "SWK 6685 Trauma"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": 2
+    },
+    "Alexander, Rand": {
+        "Gender": "Both",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6003 Generalist Social Work Practice I",
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6702 Coping with Loss",
+            "SWK 6694 General Studies in Addictions",
+            "SWK 6685 Trauma"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": 3
+    },
+    "Pessie, Reches": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6685 Trauma"
+        ],
+        "Courses": [
+            "SWK 6823 Eating Disorders",
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6003 Generalist Social Work Practice I"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Hershel, Sabel": {
+        "Gender": "M",
+        "Preferred Courses": [
+            "SWK 6702 Coping with Loss"
+        ],
+        "Courses": [
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6685 Trauma",
+            "SWK 6704 Social Work Practice with Children",
+            "SWK 6003 Generalist Social Work Practice I"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Ruth, Saperstein": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6100 HBSE"
+        ],
+        "Courses": [
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6003 Generalist Social Work Practice I"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Adam, Schachar": {
+        "Gender": "Both",
+        "Preferred Courses": [
+            "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)",
+            "SWK 6003 Generalist Social Work Practice I",
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6014 Advanced Practice II"
+        ],
+        "Courses": [
+            "SWK 6111 Psychosocial Pathology",
+            "SWK 6201 Social Welfare and Social Change"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM"
+            ]
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Tzipora, Shub": {
+        "Gender": "F",
+        "Preferred Courses": [],
+        "Courses": [
+            "SWK 6111 Psychosocial Pathology",
+            "SWK 6003 Generalist Social Work Practice I",
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6901 Integrative Thesis/Capstone",
+            "SWK 6014 Advanced Practice II"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": 3
+    },
+    "Chananyah, Silverman": {
+        "Gender": "Both",
+        "Preferred Courses": [
+            "SWK 6685 Trauma"
+        ],
+        "Courses": [
+            "SWK 6003 Generalist Social Work Practice I",
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6901 Integrative Thesis/Capstone",
+            "SWK 6014 Advanced Practice II",
+            "SWK 6694 General Studies in Addictions"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Wednesday": [
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Target_Hours": 3
+    },
+    "Joseph, Sirote": {
+        "Gender": "M",
+        "Preferred Courses": [
+            "SWK 6003 Generalist Social Work Practice I"
+        ],
+        "Courses": [
+            "SWK 6004 Generalist Social Work Practice II"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Shaya, Sussman": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6702 Coping with Loss",
+            "SWK 6685 Trauma",
+            "SWK 6694 General Studies in Addictions"
+        ],
+        "Courses": [
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6100 HBSE",
+            "SWK 6003 Generalist Social Work Practice I"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Thursday": [
+                "08:00 PM - 10:00 PM",
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Rivkah, Weiss": {
+        "Gender": "F",
+        "Preferred Courses": [
+            "SWK 6013 Advanced Practice I",
+            "SWK 6014 Advanced Practice II",
+            "SWK 6685 Trauma"
+        ],
+        "Courses": [
+            "SWK 6100 HBSE",
+            "SWK 6702 Coping with Loss"
+        ],
+        "Not available timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [
+                "12:15 PM - 02:15 PM",
+                "10:00 AM - 12:00 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "Target_Hours": null
+    },
+    "Mayer, Zuckerman": {
+        "Gender": "M",
+        "Preferred Courses": [
+            "SWK 6003 Generalist Social Work Practice I",
+            "SWK 6004 Generalist Social Work Practice II",
+            "SWK 6013 Advanced Practice I",
+            "SWK 6014 Advanced Practice II",
+            "SWK 6704 Social Work Practice with Children",
+            "SWK 6132 Philosophical & Ethical Foundations of SWK"
+        ],
+        "Courses": [
+            "SWK 6135 Cultural Diversity",
+            "SWK 6201 Social Welfare and Social Change",
+            "SWK 6100 HBSE"
+        ],
+        "Not available timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM",
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Preferred_Teaching_Slots": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Available_time_slots": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "08:00 PM - 10:00 PM"
+            ]
+        },
+        "Target_Hours": null
+    }
+}

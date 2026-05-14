@@ -1,0 +1,56 @@
+﻿This is the initial evaluation order of activities computed by FET. If the generation gets stuck after a certain number of activities, please check the activity corresponding to this number+1. You might find errors in your input.
+
+The initial order of activities (id-s):
+
+No: 1, Id: 32, Duration: 1, Teachers: Alexander, Rand, Subject: SWK 6702 Coping with Loss, Activity tags: , Students: Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 2
+No: 2, Id: 27, Duration: 1, Teachers: Chananyah, Silverman, Subject: SWK 6014 Advanced Practice II, Activity tags: , Students: Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 2
+No: 3, Id: 31, Duration: 1, Teachers: Chananyah, Silverman, Subject: SWK 6004 Generalist Social Work Practice II, Activity tags: , Students: Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 2
+No: 4, Id: 28, Duration: 1, Teachers: Martin, Lieberman, Subject: SWK 6685 Trauma, Activity tags: , Students: Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 2
+No: 5, Id: 29, Duration: 1, Teachers: Chaim, Fried, Subject: SWK 6004 Generalist Social Work Practice II, Activity tags: , Students: Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 1
+No: 6, Id: 30, Duration: 1, Teachers: Chanoch, Krohn, Subject: SWK 6702 Coping with Loss, Activity tags: , Students: Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 1
+No: 7, Id: 35, Duration: 1, Teachers: Alexander, Rand, Subject: SWK 6004 Generalist Social Work Practice II, Activity tags: , Students: Women or LOL Fall starters - Pa - Sem 2, 2023 starters - Section 1
+No: 8, Id: 25, Duration: 1, Teachers: Akiva, Perlman, Subject: SWK 6014 Advanced Practice II, Activity tags: , Students: Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 1
+No: 9, Id: 26, Duration: 1, Teachers: Eli, Kaufman, Subject: SWK 6685 Trauma, Activity tags: , Students: Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 1
+No: 10, Id: 33, Duration: 1, Teachers: Rivkah, Weiss, Subject: SWK 6014 Advanced Practice II, Activity tags: , Students: Women or LOL Fall starters - Pa - Sem 5, 2022 starters - Section 1
+No: 11, Id: 34, Duration: 1, Teachers: Tali, Aeder, Subject: SWK 6685 Trauma, Activity tags: , Students: Women or LOL Fall starters - Pa - Sem 5, 2022 starters - Section 1
+No: 12, Id: 36, Duration: 1, Teachers: Dovid, Bak, Subject: SWK 6132 Philosophical & Ethical Foundations of SWK, Activity tags: , Students: Women or LOL Fall starters - Pa - Sem 2, 2023 starters - Section 1
+No: 13, Id: 40, Duration: 1, Teachers: Yoel, Alter, Subject: SWK 6402 Applied Methods in SWK Research, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1
+No: 14, Id: 47, Duration: 1, Teachers: Alexander, Rand, Subject: SWK 6004 Generalist Social Work Practice II, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3
+No: 15, Id: 50, Duration: 1, Teachers: Yoel, Alter, Subject: SWK 6402 Applied Methods in SWK Research, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3
+No: 16, Id: 37, Duration: 1, Teachers: Tzipora, Shub, Subject: SWK 6004 Generalist Social Work Practice II, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1
+No: 17, Id: 39, Duration: 1, Teachers: Pessie, Reches, Subject: SWK 6823 Eating Disorders, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1
+No: 18, Id: 42, Duration: 1, Teachers: Tzipora, Shub, Subject: SWK 6004 Generalist Social Work Practice II, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2
+No: 19, Id: 44, Duration: 1, Teachers: Pessie, Reches, Subject: SWK 6823 Eating Disorders, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2
+No: 20, Id: 49, Duration: 1, Teachers: Pessie, Reches, Subject: SWK 6823 Eating Disorders, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3
+No: 21, Id: 22, Duration: 1, Teachers: Alexander, Rand, Subject: SWK 6003 Generalist Social Work Practice I, Activity tags: , Students: Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2
+No: 22, Id: 38, Duration: 1, Teachers: Julia, Brum, Subject: SWK 6704 Social Work Practice with Children, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1
+No: 23, Id: 43, Duration: 1, Teachers: Tara, Klestzick, Subject: SWK 6704 Social Work Practice with Children, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2
+No: 24, Id: 45, Duration: 1, Teachers: Julia, Brum, Subject: SWK 6402 Applied Methods in SWK Research, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2
+No: 25, Id: 46, Duration: 1, Teachers: Chana, Delman, Subject: SWK 6577 Perinatal/Postpartum Mental Health, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2
+No: 26, Id: 48, Duration: 1, Teachers: Tara, Klestzick, Subject: SWK 6704 Social Work Practice with Children, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3
+No: 27, Id: 51, Duration: 1, Teachers: Chana, Delman, Subject: SWK 6577 Perinatal/Postpartum Mental Health, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3
+No: 28, Id: 4, Duration: 1, Teachers: Chananyah, Silverman, Subject: SWK 6685 Trauma, Activity tags: , Students: Men Spring Starters - Sem 4, 2023 starters - Section 1
+No: 29, Id: 19, Duration: 1, Teachers: Tzipora, Shub, Subject: SWK 6003 Generalist Social Work Practice I, Activity tags: , Students: Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1
+No: 30, Id: 41, Duration: 1, Teachers: Dvora, Entin, Subject: SWK 6577 Perinatal/Postpartum Mental Health, Activity tags: , Students: Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1
+No: 31, Id: 1, Duration: 1, Teachers: Nate, Nagelblatt, Subject: SWK 6013 Advanced Practice I, Activity tags: , Students: Men Spring Starters - Sem 4, 2023 starters - Section 1
+No: 32, Id: 2, Duration: 1, Teachers: Glenn, Hirsch, Subject: SWK 6111 Psychosocial Pathology, Activity tags: , Students: Men Spring Starters - Sem 4, 2023 starters - Section 1
+No: 33, Id: 3, Duration: 1, Teachers: Chanoch, Krohn, Subject: SWK 6702 Coping with Loss, Activity tags: , Students: Men Spring Starters - Sem 4, 2023 starters - Section 1
+No: 34, Id: 5, Duration: 1, Teachers: Nate, Nagelblatt, Subject: SWK 6013 Advanced Practice I, Activity tags: , Students: Men Spring Starters - Sem 4, 2023 starters - Section 2
+No: 35, Id: 6, Duration: 1, Teachers: Glenn, Hirsch, Subject: SWK 6111 Psychosocial Pathology, Activity tags: , Students: Men Spring Starters - Sem 4, 2023 starters - Section 2
+No: 36, Id: 7, Duration: 1, Teachers: Chaim, Fried, Subject: SWK 6702 Coping with Loss, Activity tags: , Students: Men Spring Starters - Sem 4, 2023 starters - Section 2
+No: 37, Id: 8, Duration: 1, Teachers: Martin, Lieberman, Subject: SWK 6685 Trauma, Activity tags: , Students: Men Spring Starters - Sem 4, 2023 starters - Section 2
+No: 38, Id: 10, Duration: 1, Teachers: Yoel, Alter, Subject: SWK 6402 Applied Methods in SWK Research, Activity tags: , Students: Men Spring Starters - Sem 1, 2024 starters - Section 1
+No: 39, Id: 12, Duration: 1, Teachers: Yoel, Alter, Subject: SWK 6402 Applied Methods in SWK Research, Activity tags: , Students: Men Spring Starters - Sem 1, 2024 starters - Section 2
+No: 40, Id: 13, Duration: 1, Teachers: Shoshana, Friedman, Subject: SWK 6014 Advanced Practice II, Activity tags: , Students: Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1
+No: 41, Id: 14, Duration: 1, Teachers: Adam, Schachar, Subject: SWK 6403 SW Practice & Evaluation Research (Formerly 6401), Activity tags: , Students: Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1
+No: 42, Id: 15, Duration: 1, Teachers: Shaya, Sussman, Subject: SWK 6694 General Studies in Addictions, Activity tags: , Students: Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1
+No: 43, Id: 16, Duration: 1, Teachers: Shoshana, Friedman, Subject: SWK 6014 Advanced Practice II, Activity tags: , Students: Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2
+No: 44, Id: 17, Duration: 1, Teachers: Adam, Schachar, Subject: SWK 6403 SW Practice & Evaluation Research (Formerly 6401), Activity tags: , Students: Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2
+No: 45, Id: 18, Duration: 1, Teachers: Shaya, Sussman, Subject: SWK 6694 General Studies in Addictions, Activity tags: , Students: Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2
+No: 46, Id: 20, Duration: 1, Teachers: Ruth, Saperstein, Subject: SWK 6100 HBSE, Activity tags: , Students: Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1
+No: 47, Id: 21, Duration: 1, Teachers: Aviva, Biberfeld, Subject: SWK 6702 Coping with Loss, Activity tags: , Students: Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1
+No: 48, Id: 23, Duration: 1, Teachers: Ruth, Saperstein, Subject: SWK 6100 HBSE, Activity tags: , Students: Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2
+No: 49, Id: 24, Duration: 1, Teachers: Aviva, Biberfeld, Subject: SWK 6702 Coping with Loss, Activity tags: , Students: Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2
+No: 50, Id: 9, Duration: 1, Teachers: Mayer, Zuckerman, Subject: SWK 6100 HBSE, Activity tags: , Students: Men Spring Starters - Sem 1, 2024 starters - Section 1
+No: 51, Id: 11, Duration: 1, Teachers: Mayer, Zuckerman, Subject: SWK 6100 HBSE, Activity tags: , Students: Men Spring Starters - Sem 1, 2024 starters - Section 2
+End - the order of activities (id-s)

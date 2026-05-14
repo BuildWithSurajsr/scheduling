@@ -1,0 +1,315 @@
+{
+    "SWK 6013": {
+        "names": [
+            "SWK 6013 Advanced Practice I"
+        ],
+        "1": [
+            "Tali, Aeder",
+            "Shoshana, Friedman",
+            "Nate, Nagelblatt",
+            "Adam, Schachar",
+            "Rivkah, Weiss",
+            "Mayer, Zuckerman"
+        ],
+        "2": [
+            "Henchi, Goldberg",
+            "Shaya, Hecht",
+            "Yehuda, Mandel",
+            "Akiva, Perlman",
+            "Tzipora, Shub",
+            "Chananyah, Silverman"
+        ]
+    },
+    "SWK 6685": {
+        "names": [
+            "SWK 6685 Trauma"
+        ],
+        "1": [
+            "Tali, Aeder",
+            "Aviva, Biberfeld",
+            "Julia, Brum",
+            "Martin, Lieberman",
+            "Pessie, Reches",
+            "Chananyah, Silverman",
+            "Shaya, Sussman",
+            "Rivkah, Weiss"
+        ],
+        "2": [
+            "Shoshana, Friedman",
+            "Mirel, Goldstein",
+            "Shaya, Hecht",
+            "Eli, Kaufman",
+            "Tara, Klestzick",
+            "Akiva, Perlman",
+            "Alexander, Rand",
+            "Hershel, Sabel"
+        ]
+    },
+    "SWK 6694": {
+        "names": [
+            "SWK 6694 General Studies in Addictions"
+        ],
+        "1": [
+            "Shaya, Sussman"
+        ],
+        "2": [
+            "Tali, Aeder",
+            "Nate, Nagelblatt",
+            "Akiva, Perlman",
+            "Alexander, Rand",
+            "Chananyah, Silverman"
+        ]
+    },
+    "SWK 6702": {
+        "names": [
+            "SWK 6702 Coping with Loss"
+        ],
+        "1": [
+            "Aviva, Biberfeld",
+            "Dvora, Entin",
+            "Shoshana, Friedman",
+            "Hershel, Sabel",
+            "Shaya, Sussman"
+        ],
+        "2": [
+            "Tali, Aeder",
+            "Chaim, Fried",
+            "Shaya, Hecht",
+            "Tara, Klestzick",
+            "Chanoch, Krohn",
+            "Akiva, Perlman",
+            "Alexander, Rand",
+            "Rivkah, Weiss"
+        ]
+    },
+    "SWK 6132": {
+        "names": [
+            "SWK 6132 Philosophical & Ethical Foundations of SWK"
+        ],
+        "1": [
+            "Yoel, Alter",
+            "Mayer, Zuckerman"
+        ],
+        "2": [
+            "Dovid, Bak",
+            "Esther, Nekritz",
+            "Chaim, Neuhoff"
+        ]
+    },
+    "SWK 6135": {
+        "names": [
+            "SWK 6135 Cultural Diversity"
+        ],
+        "1": [
+            "Julia, Brum",
+            "Mindy, Jacobson"
+        ],
+        "2": [
+            "Yoel, Alter",
+            "Martin, Lieberman",
+            "Mayer, Zuckerman"
+        ]
+    },
+    "SWK 6201": {
+        "names": [
+            "SWK 6201 Social Welfare and Social Change"
+        ],
+        "1": [
+            "Mindy, Jacobson"
+        ],
+        "2": [
+            "Yoel, Alter",
+            "Dovid, Bak",
+            "Esther, Nekritz",
+            "Batya, Pekar",
+            "Adam, Schachar",
+            "Mayer, Zuckerman"
+        ]
+    },
+    "SWK 6003": {
+        "names": [
+            "SWK 6003 Generalist Social Work Practice I"
+        ],
+        "1": [
+            "Adam, Schachar",
+            "Joseph, Sirote",
+            "Mayer, Zuckerman"
+        ],
+        "2": [
+            "Yoel, Alter",
+            "Chaim, Fried",
+            "Alexander, Rand",
+            "Pessie, Reches",
+            "Hershel, Sabel",
+            "Ruth, Saperstein",
+            "Tzipora, Shub",
+            "Chananyah, Silverman",
+            "Shaya, Sussman"
+        ]
+    },
+    "SWK 6403": {
+        "names": [
+            "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)"
+        ],
+        "1": [
+            "Adam, Schachar"
+        ],
+        "2": [
+            "Yoel, Alter",
+            "Julia, Brum",
+            "Tara, Klestzick",
+            "Batya, Pekar"
+        ]
+    },
+    "SWK 6004": {
+        "names": [
+            "SWK 6004 Generalist Social Work Practice II"
+        ],
+        "1": [
+            "Adam, Schachar",
+            "Mayer, Zuckerman"
+        ],
+        "2": [
+            "Yoel, Alter",
+            "Chaim, Fried",
+            "Alexander, Rand",
+            "Pessie, Reches",
+            "Hershel, Sabel",
+            "Ruth, Saperstein",
+            "Tzipora, Shub",
+            "Chananyah, Silverman",
+            "Joseph, Sirote",
+            "Shaya, Sussman"
+        ]
+    },
+    "SWK 6402": {
+        "names": [
+            "SWK 6402 Applied Methods in SWK Research"
+        ],
+        "1": [],
+        "2": [
+            "Yoel, Alter",
+            "Julia, Brum",
+            "Tara, Klestzick",
+            "Batya, Pekar"
+        ]
+    },
+    "SWK 6210": {
+        "names": [
+            "SWK 6210 Advanced Policy Advocacy"
+        ],
+        "1": [],
+        "2": [
+            "Yoel, Alter",
+            "Dovid, Bak",
+            "Esther, Nekritz",
+            "Batya, Pekar"
+        ]
+    },
+    "SWK 6111": {
+        "names": [
+            "SWK 6111 Psychosocial Pathology"
+        ],
+        "1": [
+            "Aviva, Biberfeld",
+            "Julia, Brum",
+            "Mirel, Goldstein",
+            "Mindy, Jacobson"
+        ],
+        "2": [
+            "Glenn, Hirsch",
+            "Adam, Schachar",
+            "Tzipora, Shub"
+        ]
+    },
+    "SWK 6704": {
+        "names": [
+            "SWK 6704 Social Work Practice with Children"
+        ],
+        "1": [
+            "Julia, Brum",
+            "Mayer, Zuckerman"
+        ],
+        "2": [
+            "Tara, Klestzick",
+            "Chanoch, Krohn",
+            "Chaim, Neuhoff",
+            "Hershel, Sabel"
+        ]
+    },
+    "SWK 6577": {
+        "names": [
+            "SWK 6577 Perinatal/Postpartum Mental Health"
+        ],
+        "1": [],
+        "2": [
+            "Chana, Delman",
+            "Dvora, Entin"
+        ]
+    },
+    "SWK 6014": {
+        "names": [
+            "SWK 6014 Advanced Practice II"
+        ],
+        "1": [
+            "Shoshana, Friedman",
+            "Adam, Schachar",
+            "Rivkah, Weiss",
+            "Mayer, Zuckerman"
+        ],
+        "2": [
+            "Henchi, Goldberg",
+            "Shaya, Hecht",
+            "Yehuda, Mandel",
+            "Akiva, Perlman",
+            "Tzipora, Shub",
+            "Chananyah, Silverman"
+        ]
+    },
+    "SWK 6901": {
+        "names": [
+            "SWK 6901 Integrative Thesis/Capstone"
+        ],
+        "1": [],
+        "2": [
+            "Henchi, Goldberg",
+            "Shaya, Hecht",
+            "Yehuda, Mandel",
+            "Akiva, Perlman",
+            "Tzipora, Shub",
+            "Chananyah, Silverman"
+        ]
+    },
+    "Writing Seminar": {
+        "names": [
+            "Writing Seminar"
+        ],
+        "1": [],
+        "2": [
+            "Naftali, Halpern"
+        ]
+    },
+    "SWK 6100": {
+        "names": [
+            "SWK 6100 HBSE"
+        ],
+        "1": [
+            "Ruth, Saperstein"
+        ],
+        "2": [
+            "Mindy, Jacobson",
+            "Shaya, Sussman",
+            "Rivkah, Weiss",
+            "Mayer, Zuckerman"
+        ]
+    },
+    "SWK 6823": {
+        "names": [
+            "SWK 6823 Eating Disorders"
+        ],
+        "1": [],
+        "2": [
+            "Pessie, Reches"
+        ]
+    }
+}

@@ -1,0 +1,425 @@
+{
+  "success": true,
+  "total_courses": 51,
+  "assigned": 51,
+  "impossible": 0,
+  "soft_penalty": 82.5,
+  "assignments": [
+    {
+      "cohort": "Men Spring Starters - Sem 4, 2023 starters - Section 1",
+      "course_name": "SWK 6013 Advanced Practice I",
+      "course_code": "SWK 6013",
+      "professor": "Nate, Nagelblatt",
+      "day": "Monday",
+      "hour": "08:15 PM - 10:15 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 4, 2023 starters - Section 1",
+      "course_name": "SWK 6111 Psychosocial Pathology",
+      "course_code": "SWK 6111",
+      "professor": "Glenn, Hirsch",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 4, 2023 starters - Section 1",
+      "course_name": "SWK 6702 Coping with Loss",
+      "course_code": "SWK 6702",
+      "professor": "Chanoch, Krohn",
+      "day": "Tuesday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 4, 2023 starters - Section 1",
+      "course_name": "SWK 6685 Trauma",
+      "course_code": "SWK 6685",
+      "professor": "Chananyah, Silverman",
+      "day": "Tuesday",
+      "hour": "08:15 PM - 10:15 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 4, 2023 starters - Section 2",
+      "course_name": "SWK 6013 Advanced Practice I",
+      "course_code": "SWK 6013",
+      "professor": "Nate, Nagelblatt",
+      "day": "Tuesday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 4, 2023 starters - Section 2",
+      "course_name": "SWK 6111 Psychosocial Pathology",
+      "course_code": "SWK 6111",
+      "professor": "Glenn, Hirsch",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 4, 2023 starters - Section 2",
+      "course_name": "SWK 6702 Coping with Loss",
+      "course_code": "SWK 6702",
+      "professor": "Chaim, Fried",
+      "day": "Tuesday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 4, 2023 starters - Section 2",
+      "course_name": "SWK 6685 Trauma",
+      "course_code": "SWK 6685",
+      "professor": "Martin, Lieberman",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 1, 2024 starters - Section 1",
+      "course_name": "SWK 6100 HBSE",
+      "course_code": "SWK 6100",
+      "professor": "Mayer, Zuckerman",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 1, 2024 starters - Section 1",
+      "course_name": "SWK 6402 Applied Methods in SWK Research",
+      "course_code": "SWK 6402",
+      "professor": "Yoel, Alter",
+      "day": "Thursday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 1, 2024 starters - Section 2",
+      "course_name": "SWK 6100 HBSE",
+      "course_code": "SWK 6100",
+      "professor": "Mayer, Zuckerman",
+      "day": "Tuesday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Men Spring Starters - Sem 1, 2024 starters - Section 2",
+      "course_name": "SWK 6402 Applied Methods in SWK Research",
+      "course_code": "SWK 6402",
+      "professor": "Yoel, Alter",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1",
+      "course_name": "SWK 6014 Advanced Practice II",
+      "course_code": "SWK 6014",
+      "professor": "Shoshana, Friedman",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1",
+      "course_name": "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)",
+      "course_code": "SWK 6403",
+      "professor": "Adam, Schachar",
+      "day": "Sunday",
+      "hour": "12:15 PM - 02:15 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1",
+      "course_name": "SWK 6694 General Studies in Addictions",
+      "course_code": "SWK 6694",
+      "professor": "Shaya, Sussman",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2",
+      "course_name": "SWK 6014 Advanced Practice II",
+      "course_code": "SWK 6014",
+      "professor": "Shoshana, Friedman",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2",
+      "course_name": "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)",
+      "course_code": "SWK 6403",
+      "professor": "Adam, Schachar",
+      "day": "Sunday",
+      "hour": "10:00 AM - 12:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2",
+      "course_name": "SWK 6694 General Studies in Addictions",
+      "course_code": "SWK 6694",
+      "professor": "Shaya, Sussman",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1",
+      "course_name": "SWK 6003 Generalist Social Work Practice I",
+      "course_code": "SWK 6003",
+      "professor": "Tzipora, Shub",
+      "day": "Sunday",
+      "hour": "10:00 AM - 12:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1",
+      "course_name": "SWK 6100 HBSE",
+      "course_code": "SWK 6100",
+      "professor": "Ruth, Saperstein",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1",
+      "course_name": "SWK 6702 Coping with Loss",
+      "course_code": "SWK 6702",
+      "professor": "Aviva, Biberfeld",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2",
+      "course_name": "SWK 6003 Generalist Social Work Practice I",
+      "course_code": "SWK 6003",
+      "professor": "Alexander, Rand",
+      "day": "Sunday",
+      "hour": "10:00 AM - 12:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2",
+      "course_name": "SWK 6100 HBSE",
+      "course_code": "SWK 6100",
+      "professor": "Ruth, Saperstein",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2",
+      "course_name": "SWK 6702 Coping with Loss",
+      "course_code": "SWK 6702",
+      "professor": "Aviva, Biberfeld",
+      "day": "Sunday",
+      "hour": "12:15 PM - 02:15 PM"
+    },
+    {
+      "cohort": "Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 1",
+      "course_name": "SWK 6014 Advanced Practice II",
+      "course_code": "SWK 6014",
+      "professor": "Akiva, Perlman",
+      "day": "Monday",
+      "hour": "08:15 PM - 10:15 PM"
+    },
+    {
+      "cohort": "Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 1",
+      "course_name": "SWK 6685 Trauma",
+      "course_code": "SWK 6685",
+      "professor": "Eli, Kaufman",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 2",
+      "course_name": "SWK 6014 Advanced Practice II",
+      "course_code": "SWK 6014",
+      "professor": "Chananyah, Silverman",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 2",
+      "course_name": "SWK 6685 Trauma",
+      "course_code": "SWK 6685",
+      "professor": "Martin, Lieberman",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 1",
+      "course_name": "SWK 6004 Generalist Social Work Practice II",
+      "course_code": "SWK 6004",
+      "professor": "Chaim, Fried",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 1",
+      "course_name": "SWK 6702 Coping with Loss",
+      "course_code": "SWK 6702",
+      "professor": "Chanoch, Krohn",
+      "day": "Monday",
+      "hour": "08:15 PM - 10:15 PM"
+    },
+    {
+      "cohort": "Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 2",
+      "course_name": "SWK 6004 Generalist Social Work Practice II",
+      "course_code": "SWK 6004",
+      "professor": "Chananyah, Silverman",
+      "day": "Monday",
+      "hour": "08:15 PM - 10:15 PM"
+    },
+    {
+      "cohort": "Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 2",
+      "course_name": "SWK 6702 Coping with Loss",
+      "course_code": "SWK 6702",
+      "professor": "Alexander, Rand",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - Pa - Sem 5, 2022 starters - Section 1",
+      "course_name": "SWK 6014 Advanced Practice II",
+      "course_code": "SWK 6014",
+      "professor": "Rivkah, Weiss",
+      "day": "Wednesday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - Pa - Sem 5, 2022 starters - Section 1",
+      "course_name": "SWK 6685 Trauma",
+      "course_code": "SWK 6685",
+      "professor": "Tali, Aeder",
+      "day": "Wednesday",
+      "hour": "10:00 AM - 12:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - Pa - Sem 2, 2023 starters - Section 1",
+      "course_name": "SWK 6004 Generalist Social Work Practice II",
+      "course_code": "SWK 6004",
+      "professor": "Alexander, Rand",
+      "day": "Wednesday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - Pa - Sem 2, 2023 starters - Section 1",
+      "course_name": "SWK 6132 Philosophical & Ethical Foundations of SWK",
+      "course_code": "SWK 6132",
+      "professor": "Dovid, Bak",
+      "day": "Wednesday",
+      "hour": "10:00 AM - 12:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1",
+      "course_name": "SWK 6004 Generalist Social Work Practice II",
+      "course_code": "SWK 6004",
+      "professor": "Tzipora, Shub",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1",
+      "course_name": "SWK 6704 Social Work Practice with Children",
+      "course_code": "SWK 6704",
+      "professor": "Julia, Brum",
+      "day": "Monday",
+      "hour": "08:15 PM - 10:15 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1",
+      "course_name": "SWK 6823 Eating Disorders",
+      "course_code": "SWK 6823",
+      "professor": "Pessie, Reches",
+      "day": "Sunday",
+      "hour": "12:15 PM - 02:15 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1",
+      "course_name": "SWK 6402 Applied Methods in SWK Research",
+      "course_code": "SWK 6402",
+      "professor": "Yoel, Alter",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1",
+      "course_name": "SWK 6577 Perinatal/Postpartum Mental Health",
+      "course_code": "SWK 6577",
+      "professor": "Dvora, Entin",
+      "day": "Sunday",
+      "hour": "10:00 AM - 12:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2",
+      "course_name": "SWK 6004 Generalist Social Work Practice II",
+      "course_code": "SWK 6004",
+      "professor": "Tzipora, Shub",
+      "day": "Monday",
+      "hour": "08:15 PM - 10:15 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2",
+      "course_name": "SWK 6704 Social Work Practice with Children",
+      "course_code": "SWK 6704",
+      "professor": "Tara, Klestzick",
+      "day": "Sunday",
+      "hour": "12:15 PM - 02:15 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2",
+      "course_name": "SWK 6823 Eating Disorders",
+      "course_code": "SWK 6823",
+      "professor": "Pessie, Reches",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2",
+      "course_name": "SWK 6402 Applied Methods in SWK Research",
+      "course_code": "SWK 6402",
+      "professor": "Julia, Brum",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2",
+      "course_name": "SWK 6577 Perinatal/Postpartum Mental Health",
+      "course_code": "SWK 6577",
+      "professor": "Chana, Delman",
+      "day": "Sunday",
+      "hour": "10:00 AM - 12:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3",
+      "course_name": "SWK 6004 Generalist Social Work Practice II",
+      "course_code": "SWK 6004",
+      "professor": "Alexander, Rand",
+      "day": "Tuesday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3",
+      "course_name": "SWK 6704 Social Work Practice with Children",
+      "course_code": "SWK 6704",
+      "professor": "Tara, Klestzick",
+      "day": "Monday",
+      "hour": "06:00 PM - 08:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3",
+      "course_name": "SWK 6823 Eating Disorders",
+      "course_code": "SWK 6823",
+      "professor": "Pessie, Reches",
+      "day": "Monday",
+      "hour": "08:00 PM - 10:00 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3",
+      "course_name": "SWK 6402 Applied Methods in SWK Research",
+      "course_code": "SWK 6402",
+      "professor": "Yoel, Alter",
+      "day": "Monday",
+      "hour": "08:15 PM - 10:15 PM"
+    },
+    {
+      "cohort": "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3",
+      "course_name": "SWK 6577 Perinatal/Postpartum Mental Health",
+      "course_code": "SWK 6577",
+      "professor": "Chana, Delman",
+      "day": "Sunday",
+      "hour": "12:15 PM - 02:15 PM"
+    }
+  ],
+  "impossible_courses": [],
+  "statistics": {
+    "restarts": 0,
+    "iterations": 0,
+    "max_restarts": 15,
+    "max_iterations": 300000,
+    "repair_tries": 2500
+  }
+}

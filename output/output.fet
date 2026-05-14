@@ -1,0 +1,5361 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<fet version="7.5.8">
+
+  <Mode>Official</Mode>
+
+  <Institution_Name>Yeshiva University WSSW Program</Institution_Name>
+
+
+
+  <Space_Constraints_List>
+
+    <ConstraintBasicCompulsorySpace>
+
+      <Weight_Percentage>100</Weight_Percentage>
+
+      <Active>true</Active>
+
+    </ConstraintBasicCompulsorySpace>
+
+  </Space_Constraints_List>
+
+
+
+<Days_List>
+
+  <Number_of_Days>5</Number_of_Days>
+
+  <Day>
+
+    <Name>Sunday</Name>
+
+    <Long_Name>Sunday</Long_Name>
+
+  </Day>
+
+  <Day>
+
+    <Name>Monday</Name>
+
+    <Long_Name>Monday</Long_Name>
+
+  </Day>
+
+  <Day>
+
+    <Name>Tuesday</Name>
+
+    <Long_Name>Tuesday</Long_Name>
+
+  </Day>
+
+  <Day>
+
+    <Name>Wednesday</Name>
+
+    <Long_Name>Wednesday</Long_Name>
+
+  </Day>
+
+  <Day>
+
+    <Name>Thursday</Name>
+
+    <Long_Name>Thursday</Long_Name>
+
+  </Day>
+
+</Days_List>
+
+
+
+<Hours_List>
+
+  <Number_of_Hours>5</Number_of_Hours>
+
+  <Hour>
+
+    <Name>10:00 AM - 12:00 PM</Name>
+
+    <Long_Name>10:00 AM - 12:00 PM</Long_Name>
+
+  </Hour>
+
+  <Hour>
+
+    <Name>12:15 PM - 02:15 PM</Name>
+
+    <Long_Name>12:15 PM - 02:15 PM</Long_Name>
+
+  </Hour>
+
+  <Hour>
+
+    <Name>06:00 PM - 08:00 PM</Name>
+
+    <Long_Name>06:00 PM - 08:00 PM</Long_Name>
+
+  </Hour>
+
+  <Hour>
+
+    <Name>08:00 PM - 10:00 PM</Name>
+
+    <Long_Name>08:00 PM - 10:00 PM</Long_Name>
+
+  </Hour>
+
+  <Hour>
+
+    <Name>08:15 PM - 10:15 PM</Name>
+
+    <Long_Name>08:15 PM - 10:15 PM</Long_Name>
+
+  </Hour>
+
+</Hours_List>
+
+
+
+  <Subjects_List>
+
+    <Subject>
+
+      <Name>SWK 6001 Field Planning Seminar</Name>
+
+      <Code>SWK 6001</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6003 Generalist Social Work Practice I</Name>
+
+      <Code>SWK 6003</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6004 Generalist Social Work Practice II</Name>
+
+      <Code>SWK 6004</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6013 Advanced Practice I</Name>
+
+      <Code>SWK 6013</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6014 Advanced Practice II</Name>
+
+      <Code>SWK 6014</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6100 HBSE</Name>
+
+      <Code>SWK 6100</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6111 Psychosocial Pathology</Name>
+
+      <Code>SWK 6111</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6132 Philosophical &amp; Ethical Foundations of SWK</Name>
+
+      <Code>SWK 6132</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6135 Cultural Diversity</Name>
+
+      <Code>SWK 6135</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6201 Social Welfare and Social Change</Name>
+
+      <Code>SWK 6201</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6210 Advanced Policy Advocacy</Name>
+
+      <Code>SWK 6210</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6402 Applied Methods in SWK Research</Name>
+
+      <Code>SWK 6402</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6403 SW Practice &amp; Evaluation Research (Formerly 6401)</Name>
+
+      <Code>SWK 6403</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6531 Generalist Practicum I (300 hrs)</Name>
+
+      <Code>SWK 6531</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6532 Generalist Practicum II (300 hrs)</Name>
+
+      <Code>SWK 6532</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6534 Generalist Practicum Extension (.5 credits)</Name>
+
+      <Code>SWK 6534</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6535 Advanced Practicum I (300 hrs)</Name>
+
+      <Code>SWK 6535</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6536 Advanced Practicum II (300 hrs)</Name>
+
+      <Code>SWK 6536</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6538 Advanced Practicum Extension (.5 credits)</Name>
+
+      <Code>SWK 6538</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6577 Perinatal/Postpartum Mental Health</Name>
+
+      <Code>SWK 6577</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6685 Trauma</Name>
+
+      <Code>SWK 6685</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6694 General Studies in Addictions</Name>
+
+      <Code>SWK 6694</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6702 Coping with Loss</Name>
+
+      <Code>SWK 6702</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6704 Social Work Practice with Children</Name>
+
+      <Code>SWK 6704</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6823 Eating Disorders</Name>
+
+      <Code>SWK 6823</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>SWK 6901 Integrative Thesis/Capstone</Name>
+
+      <Code>SWK 6901</Code>
+
+    </Subject>
+
+    <Subject>
+
+      <Name>Writing Seminar</Name>
+
+    </Subject>
+
+  </Subjects_List>
+
+
+<Teachers_List>
+    <Teacher>
+      <Name>Tali, Aeder</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6694 General Studies in Addictions</Qualified_Subject>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Yoel, Alter</Name>
+      <Target_Number_of_Hours>4</Target_Number_of_Hours>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6132 Philosophical &amp; Ethical Foundations of SWK</Qualified_Subject>
+        <Qualified_Subject>SWK 6135 Cultural Diversity</Qualified_Subject>
+        <Qualified_Subject>SWK 6201 Social Welfare and Social Change</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6403 SW Practice &amp; Evaluation Research (Formerly 6401)</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6402 Applied Methods in SWK Research</Qualified_Subject>
+        <Qualified_Subject>SWK 6210 Advanced Policy Advocacy</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Dovid, Bak</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6132 Philosophical &amp; Ethical Foundations of SWK</Qualified_Subject>
+        <Qualified_Subject>SWK 6210 Advanced Policy Advocacy</Qualified_Subject>
+        <Qualified_Subject>SWK 6201 Social Welfare and Social Change</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Aviva, Biberfeld</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6111 Psychosocial Pathology</Qualified_Subject>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Julia, Brum</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6704 Social Work Practice with Children</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6135 Cultural Diversity</Qualified_Subject>
+        <Qualified_Subject>SWK 6111 Psychosocial Pathology</Qualified_Subject>
+        <Qualified_Subject>SWK 6402 Applied Methods in SWK Research</Qualified_Subject>
+        <Qualified_Subject>SWK 6403 SW Practice &amp; Evaluation Research (Formerly 6401)</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Chana, Delman</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6577 Perinatal/Postpartum Mental Health</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Dvora, Entin</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6577 Perinatal/Postpartum Mental Health</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Chaim, Fried</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Shoshana, Friedman</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Henchi, Goldberg</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6901 Integrative Thesis/Capstone</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Mirel, Goldstein</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6111 Psychosocial Pathology</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Naftali, Halpern</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>Writing Seminar</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Shaya, Hecht</Name>
+      <Target_Number_of_Hours>3</Target_Number_of_Hours>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6901 Integrative Thesis/Capstone</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Glenn, Hirsch</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6111 Psychosocial Pathology</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Mindy, Jacobson</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6111 Psychosocial Pathology</Qualified_Subject>
+        <Qualified_Subject>SWK 6201 Social Welfare and Social Change</Qualified_Subject>
+        <Qualified_Subject>SWK 6135 Cultural Diversity</Qualified_Subject>
+        <Qualified_Subject>SWK 6100 HBSE</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Eli, Kaufman</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Tara, Klestzick</Name>
+      <Target_Number_of_Hours>3</Target_Number_of_Hours>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6403 SW Practice &amp; Evaluation Research (Formerly 6401)</Qualified_Subject>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6704 Social Work Practice with Children</Qualified_Subject>
+        <Qualified_Subject>SWK 6402 Applied Methods in SWK Research</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Chanoch, Krohn</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6704 Social Work Practice with Children</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Martin, Lieberman</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6135 Cultural Diversity</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Yehuda, Mandel</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6901 Integrative Thesis/Capstone</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Nate, Nagelblatt</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6694 General Studies in Addictions</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Esther, Nekritz</Name>
+      <Target_Number_of_Hours>2</Target_Number_of_Hours>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6132 Philosophical &amp; Ethical Foundations of SWK</Qualified_Subject>
+        <Qualified_Subject>SWK 6210 Advanced Policy Advocacy</Qualified_Subject>
+        <Qualified_Subject>SWK 6201 Social Welfare and Social Change</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Chaim, Neuhoff</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6132 Philosophical &amp; Ethical Foundations of SWK</Qualified_Subject>
+        <Qualified_Subject>SWK 6704 Social Work Practice with Children</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Batya, Pekar</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6402 Applied Methods in SWK Research</Qualified_Subject>
+        <Qualified_Subject>SWK 6201 Social Welfare and Social Change</Qualified_Subject>
+        <Qualified_Subject>SWK 6403 SW Practice &amp; Evaluation Research (Formerly 6401)</Qualified_Subject>
+        <Qualified_Subject>SWK 6210 Advanced Policy Advocacy</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Akiva, Perlman</Name>
+      <Target_Number_of_Hours>2</Target_Number_of_Hours>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6901 Integrative Thesis/Capstone</Qualified_Subject>
+        <Qualified_Subject>SWK 6694 General Studies in Addictions</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Alexander, Rand</Name>
+      <Target_Number_of_Hours>3</Target_Number_of_Hours>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6694 General Studies in Addictions</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Pessie, Reches</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6823 Eating Disorders</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Hershel, Sabel</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6704 Social Work Practice with Children</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Ruth, Saperstein</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6100 HBSE</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Adam, Schachar</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6403 SW Practice &amp; Evaluation Research (Formerly 6401)</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6111 Psychosocial Pathology</Qualified_Subject>
+        <Qualified_Subject>SWK 6201 Social Welfare and Social Change</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Tzipora, Shub</Name>
+      <Target_Number_of_Hours>3</Target_Number_of_Hours>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6111 Psychosocial Pathology</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6901 Integrative Thesis/Capstone</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Chananyah, Silverman</Name>
+      <Target_Number_of_Hours>3</Target_Number_of_Hours>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6901 Integrative Thesis/Capstone</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6694 General Studies in Addictions</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Joseph, Sirote</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Shaya, Sussman</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6694 General Studies in Addictions</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6100 HBSE</Qualified_Subject>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Rivkah, Weiss</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6685 Trauma</Qualified_Subject>
+        <Qualified_Subject>SWK 6100 HBSE</Qualified_Subject>
+        <Qualified_Subject>SWK 6702 Coping with Loss</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+    <Teacher>
+      <Name>Mayer, Zuckerman</Name>
+      <Qualified_Subjects>
+        <Qualified_Subject>SWK 6003 Generalist Social Work Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6004 Generalist Social Work Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6013 Advanced Practice I</Qualified_Subject>
+        <Qualified_Subject>SWK 6014 Advanced Practice II</Qualified_Subject>
+        <Qualified_Subject>SWK 6704 Social Work Practice with Children</Qualified_Subject>
+        <Qualified_Subject>SWK 6132 Philosophical &amp; Ethical Foundations of SWK</Qualified_Subject>
+        <Qualified_Subject>SWK 6135 Cultural Diversity</Qualified_Subject>
+        <Qualified_Subject>SWK 6201 Social Welfare and Social Change</Qualified_Subject>
+        <Qualified_Subject>SWK 6100 HBSE</Qualified_Subject>
+      </Qualified_Subjects>
+    </Teacher>
+</Teachers_List>
+
+
+
+<Students_List>
+
+
+
+    <Year>
+
+        <Name>Men Spring Starters - Sem 4, 2023 starters - Section 1</Name>
+
+        <Long_Name>Men Spring 2023 starters - Section 1 (Semester 4, Year 0)</Long_Name>
+
+        <Code>Sem 4, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Men Spring Starters - Sem 4, 2023 starters - Section 2</Name>
+
+        <Long_Name>Men Spring 2023 starters - Section 2 (Semester 4, Year 0)</Long_Name>
+
+        <Code>Sem 4, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Men Spring Starters - Sem 1, 2024 starters - Section 1</Name>
+
+        <Long_Name>Men Spring 2024 starters - Section 1 (Semester 1, Year 0)</Long_Name>
+
+        <Code>Sem 1, 2024 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Men Spring Starters - Sem 1, 2024 starters - Section 2</Name>
+
+        <Long_Name>Men Spring 2024 starters - Section 2 (Semester 1, Year 0)</Long_Name>
+
+        <Code>Sem 1, 2024 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1</Name>
+
+        <Long_Name>LOL Spring 2023 starters - Section 1 (Semester 4, Year 0)</Long_Name>
+
+        <Code>Sem 4, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2</Name>
+
+        <Long_Name>LOL Spring 2023 starters - Section 2 (Semester 4, Year 0)</Long_Name>
+
+        <Code>Sem 4, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1</Name>
+
+        <Long_Name>LOL Spring 2024 starters - Section 1 (Semester 1, Year 0)</Long_Name>
+
+        <Code>Sem 1, 2024 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2</Name>
+
+        <Long_Name>LOL Spring 2024 starters - Section 2 (Semester 1, Year 0)</Long_Name>
+
+        <Code>Sem 1, 2024 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 1</Name>
+
+        <Long_Name>Men Summer 2022 starters - Section 1 (Semester 6, Year 0) Leadership</Long_Name>
+
+        <Code>Sem 6, 2022 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 2</Name>
+
+        <Long_Name>Men Summer 2022 starters - Section 2 (Semester 6, Year 0) Leadership</Long_Name>
+
+        <Code>Sem 6, 2022 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 1</Name>
+
+        <Long_Name>Men Summer 2023 starters - Section 1 (Semester 3, Year 0) Leadership</Long_Name>
+
+        <Code>Sem 3, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 2</Name>
+
+        <Long_Name>Men Summer 2023 starters - Section 2 (Semester 3, Year 0) Leadership</Long_Name>
+
+        <Code>Sem 3, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Fall starters - Pa - Sem 5, 2022 starters - Section 1</Name>
+
+        <Long_Name>MSW LOL Fall 2022 starters (Semester 5, Year 0) Online Wednesday PART TIME</Long_Name>
+
+        <Code>Sem 5, 2022 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Fall starters - Pa - Sem 2, 2023 starters - Section 1</Name>
+
+        <Long_Name>MSW LOL Fall 2023 starters (Semester 2, Year 0) Online Wednesday PART TIME</Long_Name>
+
+        <Code>Sem 2, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1</Name>
+
+        <Long_Name>MSW LOL Fall 2023 starters (Semester 2, Year 0) Online Sunday 1</Long_Name>
+
+        <Code>Sem 2, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2</Name>
+
+        <Long_Name>MSW LOL Fall 2023 starters (Semester 2, Year 0) Online Sunday 2</Long_Name>
+
+        <Code>Sem 2, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+    <Year>
+
+        <Name>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3</Name>
+
+        <Long_Name>MSW LOL Fall 2023 starters (Semester 2, Year 0) Online Sunday 3</Long_Name>
+
+        <Code>Sem 2, 2023 starters</Code>
+
+        <Number_of_Students>0</Number_of_Students>
+
+        <Number_of_Categories>0</Number_of_Categories>
+
+        <First_Category_Is_Permanent>false</First_Category_Is_Permanent>
+
+    </Year>
+
+
+
+</Students_List>
+
+
+
+
+
+
+
+<Time_Constraints_List>
+
+    <ConstraintBasicCompulsoryTime>
+
+      <Weight_Percentage>100</Weight_Percentage>
+
+      <Active>true</Active>
+
+    </ConstraintBasicCompulsoryTime>
+
+
+
+    <ConstraintStudentsPairOfMutuallyExclusiveTimeSlots>
+
+      <Weight_Percentage>100</Weight_Percentage>
+
+      <First_Time_Slot>
+
+        <Day>Monday</Day>
+
+        <Hour>08:00 PM - 10:00 PM</Hour>
+
+      </First_Time_Slot>
+
+      <Second_Time_Slot>
+
+        <Day>Monday</Day>
+
+        <Hour>08:15 PM - 10:15 PM</Hour>
+
+      </Second_Time_Slot>
+
+      <Active>true</Active>
+
+    </ConstraintStudentsPairOfMutuallyExclusiveTimeSlots>
+
+
+
+    <ConstraintStudentsPairOfMutuallyExclusiveTimeSlots>
+
+      <Weight_Percentage>100</Weight_Percentage>
+
+      <First_Time_Slot>
+
+        <Day>Tuesday</Day>
+
+        <Hour>08:00 PM - 10:00 PM</Hour>
+
+      </First_Time_Slot>
+
+      <Second_Time_Slot>
+
+        <Day>Tuesday</Day>
+
+        <Hour>08:15 PM - 10:15 PM</Hour>
+
+      </Second_Time_Slot>
+
+      <Active>true</Active>
+
+    </ConstraintStudentsPairOfMutuallyExclusiveTimeSlots>
+
+
+
+    <ConstraintStudentsPairOfMutuallyExclusiveTimeSlots>
+
+      <Weight_Percentage>100</Weight_Percentage>
+
+      <First_Time_Slot>
+
+        <Day>Wednesday</Day>
+
+        <Hour>08:00 PM - 10:00 PM</Hour>
+
+      </First_Time_Slot>
+
+      <Second_Time_Slot>
+
+        <Day>Wednesday</Day>
+
+        <Hour>08:15 PM - 10:15 PM</Hour>
+
+      </Second_Time_Slot>
+
+      <Active>true</Active>
+
+    </ConstraintStudentsPairOfMutuallyExclusiveTimeSlots>
+
+
+
+    <ConstraintStudentsPairOfMutuallyExclusiveTimeSlots>
+
+      <Weight_Percentage>100</Weight_Percentage>
+
+      <First_Time_Slot>
+
+        <Day>Thursday</Day>
+
+        <Hour>08:00 PM - 10:00 PM</Hour>
+
+      </First_Time_Slot>
+
+      <Second_Time_Slot>
+
+        <Day>Thursday</Day>
+
+        <Hour>08:15 PM - 10:15 PM</Hour>
+
+      </Second_Time_Slot>
+
+      <Active>true</Active>
+
+    </ConstraintStudentsPairOfMutuallyExclusiveTimeSlots>
+
+
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Spring Starters - Sem 4, 2023 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Spring Starters - Sem 4, 2023 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>13</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Spring Starters - Sem 4, 2023 starters - Section 2</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Spring Starters - Sem 4, 2023 starters - Section 2</Students>
+
+        <Number_of_Not_Available_Times>13</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Spring Starters - Sem 1, 2024 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Spring Starters - Sem 1, 2024 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>13</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Spring Starters - Sem 1, 2024 starters - Section 2</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Spring Starters - Sem 1, 2024 starters - Section 2</Students>
+
+        <Number_of_Not_Available_Times>13</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2</Students>
+
+        <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2</Students>
+
+        <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>1</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>22</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 2</Students>
+
+        <Max_Days_Per_Week>1</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 2</Students>
+
+        <Number_of_Not_Available_Times>22</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>1</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>22</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 2</Students>
+
+        <Max_Days_Per_Week>1</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 2</Students>
+
+        <Number_of_Not_Available_Times>22</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - Pa - Sem 5, 2022 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>1</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - Pa - Sem 5, 2022 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>20</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - Pa - Sem 2, 2023 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>1</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - Pa - Sem 2, 2023 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>20</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1</Students>
+
+        <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2</Students>
+
+        <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+    <ConstraintStudentsSetMaxDaysPerWeek>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3</Students>
+
+        <Max_Days_Per_Week>2</Max_Days_Per_Week>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetMaxDaysPerWeek>
+
+
+
+
+
+    <ConstraintStudentsSetNotAvailableTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Students>Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3</Students>
+
+        <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Wednesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Not_Available_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Not_Available_Time>
+
+        <Active>true</Active>
+
+    </ConstraintStudentsSetNotAvailableTimes>
+
+
+
+        <ConstraintBreakTimes>
+
+        <Weight_Percentage>100</Weight_Percentage>
+
+        <Number_of_Break_Times>9</Number_of_Break_Times>
+
+        <Break_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>06:00 PM - 08:00 PM</Hour>
+
+        </Break_Time>
+
+        <Break_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:00 PM - 10:00 PM</Hour>
+
+        </Break_Time>
+
+        <Break_Time>
+
+            <Day>Sunday</Day>
+
+            <Hour>08:15 PM - 10:15 PM</Hour>
+
+        </Break_Time>
+
+        <Break_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Break_Time>
+
+        <Break_Time>
+
+            <Day>Monday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Break_Time>
+
+        <Break_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Break_Time>
+
+        <Break_Time>
+
+            <Day>Tuesday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Break_Time>
+
+        <Break_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>10:00 AM - 12:00 PM</Hour>
+
+        </Break_Time>
+
+        <Break_Time>
+
+            <Day>Thursday</Day>
+
+            <Hour>12:15 PM - 02:15 PM</Hour>
+
+        </Break_Time>
+
+        <Active>true</Active>
+
+    </ConstraintBreakTimes>
+
+
+
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Tali, Aeder</Teacher>
+      <Number_of_Not_Available_Times>12</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Yoel, Alter</Teacher>
+      <Number_of_Not_Available_Times>3</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Dovid, Bak</Teacher>
+      <Number_of_Not_Available_Times>12</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Aviva, Biberfeld</Teacher>
+      <Number_of_Not_Available_Times>7</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Julia, Brum</Teacher>
+      <Number_of_Not_Available_Times>0</Number_of_Not_Available_Times>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Chana, Delman</Teacher>
+      <Number_of_Not_Available_Times>10</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Dvora, Entin</Teacher>
+      <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Chaim, Fried</Teacher>
+      <Number_of_Not_Available_Times>12</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Shoshana, Friedman</Teacher>
+      <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Henchi, Goldberg</Teacher>
+      <Number_of_Not_Available_Times>10</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Mirel, Goldstein</Teacher>
+      <Number_of_Not_Available_Times>12</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Naftali, Halpern</Teacher>
+      <Number_of_Not_Available_Times>2</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Shaya, Hecht</Teacher>
+      <Number_of_Not_Available_Times>8</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Glenn, Hirsch</Teacher>
+      <Number_of_Not_Available_Times>13</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Mindy, Jacobson</Teacher>
+      <Number_of_Not_Available_Times>10</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Eli, Kaufman</Teacher>
+      <Number_of_Not_Available_Times>10</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Tara, Klestzick</Teacher>
+      <Number_of_Not_Available_Times>1</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Chanoch, Krohn</Teacher>
+      <Number_of_Not_Available_Times>4</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Martin, Lieberman</Teacher>
+      <Number_of_Not_Available_Times>12</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Yehuda, Mandel</Teacher>
+      <Number_of_Not_Available_Times>9</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Nate, Nagelblatt</Teacher>
+      <Number_of_Not_Available_Times>4</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Esther, Nekritz</Teacher>
+      <Number_of_Not_Available_Times>2</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Chaim, Neuhoff</Teacher>
+      <Number_of_Not_Available_Times>0</Number_of_Not_Available_Times>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Batya, Pekar</Teacher>
+      <Number_of_Not_Available_Times>2</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Akiva, Perlman</Teacher>
+      <Number_of_Not_Available_Times>8</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Alexander, Rand</Teacher>
+      <Number_of_Not_Available_Times>11</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Pessie, Reches</Teacher>
+      <Number_of_Not_Available_Times>10</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Hershel, Sabel</Teacher>
+      <Number_of_Not_Available_Times>1</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Ruth, Saperstein</Teacher>
+      <Number_of_Not_Available_Times>3</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Adam, Schachar</Teacher>
+      <Number_of_Not_Available_Times>12</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Tzipora, Shub</Teacher>
+      <Number_of_Not_Available_Times>13</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Chananyah, Silverman</Teacher>
+      <Number_of_Not_Available_Times>0</Number_of_Not_Available_Times>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Joseph, Sirote</Teacher>
+      <Number_of_Not_Available_Times>14</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Shaya, Sussman</Teacher>
+      <Number_of_Not_Available_Times>12</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Rivkah, Weiss</Teacher>
+      <Number_of_Not_Available_Times>12</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+    <ConstraintTeacherNotAvailableTimes>
+      <Weight_Percentage>100</Weight_Percentage>
+      <Teacher>Mayer, Zuckerman</Teacher>
+      <Number_of_Not_Available_Times>10</Number_of_Not_Available_Times>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Sunday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>06:00 PM - 08:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>10:00 AM - 12:00 PM</Hour>
+      </Not_Available_Time>
+      <Not_Available_Time>
+        <Day>Wednesday</Day>
+        <Hour>12:15 PM - 02:15 PM</Hour>
+      </Not_Available_Time>
+      <Active>true</Active>
+    </ConstraintTeacherNotAvailableTimes>
+      <ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <Weight_Percentage>100</Weight_Percentage>
+      <First_Time_Slot>
+        <Day>Sunday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </First_Time_Slot>
+      <Second_Time_Slot>
+        <Day>Sunday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Second_Time_Slot>
+      <Active>true</Active>
+      </ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <Weight_Percentage>100</Weight_Percentage>
+      <First_Time_Slot>
+        <Day>Monday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </First_Time_Slot>
+      <Second_Time_Slot>
+        <Day>Monday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Second_Time_Slot>
+      <Active>true</Active>
+      </ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <Weight_Percentage>100</Weight_Percentage>
+      <First_Time_Slot>
+        <Day>Tuesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </First_Time_Slot>
+      <Second_Time_Slot>
+        <Day>Tuesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Second_Time_Slot>
+      <Active>true</Active>
+      </ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <Weight_Percentage>100</Weight_Percentage>
+      <First_Time_Slot>
+        <Day>Wednesday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </First_Time_Slot>
+      <Second_Time_Slot>
+        <Day>Wednesday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Second_Time_Slot>
+      <Active>true</Active>
+      </ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+      <Weight_Percentage>100</Weight_Percentage>
+      <First_Time_Slot>
+        <Day>Thursday</Day>
+        <Hour>08:00 PM - 10:00 PM</Hour>
+      </First_Time_Slot>
+      <Second_Time_Slot>
+        <Day>Thursday</Day>
+        <Hour>08:15 PM - 10:15 PM</Hour>
+      </Second_Time_Slot>
+      <Active>true</Active>
+      </ConstraintTeachersPairOfMutuallyExclusiveTimeSlots>
+
+    </Time_Constraints_List>
+
+</fet>

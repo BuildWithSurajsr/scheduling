@@ -1,0 +1,1230 @@
+{
+    "Men Spring Starters - Sem 4, 2023 starters - Section 1": {
+        "other name": "Men Spring 2023 starters - Section 1 (Semester 4, Year 0)",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Men Spring Starters",
+        "courses": {
+            "SWK 6013 Advanced Practice I": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6111 Psychosocial Pathology": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6702 Coping with Loss": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6685 Trauma": [
+                "LV",
+                "CORE"
+            ]
+        },
+        "gender": "M"
+    },
+    "Men Spring Starters - Sem 4, 2023 starters - Section 2": {
+        "other name": "Men Spring 2023 starters - Section 2 (Semester 4, Year 0)",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Men Spring Starters",
+        "courses": {
+            "SWK 6013 Advanced Practice I": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6111 Psychosocial Pathology": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6702 Coping with Loss": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6685 Trauma": [
+                "LV",
+                "CORE"
+            ]
+        },
+        "gender": "M"
+    },
+    "Men Spring Starters - Sem 1, 2024 starters - Section 1": {
+        "other name": "Men Spring 2024 starters - Section 1 (Semester 1, Year 0)",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Men Spring Starters",
+        "courses": {
+            "SWK 6100 HBSE": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6402 Applied Methods in SWK Research": [
+                "LV",
+                "CORE"
+            ],
+            "Writing Seminar": [
+                "NULL",
+                "NULL"
+            ],
+            "SWK 6001 Field Planning Seminar": [
+                "PRACTICAL",
+                "NULL"
+            ]
+        },
+        "gender": "M"
+    },
+    "Men Spring Starters - Sem 1, 2024 starters - Section 2": {
+        "other name": "Men Spring 2024 starters - Section 2 (Semester 1, Year 0)",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Men Spring Starters",
+        "courses": {
+            "SWK 6100 HBSE": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6402 Applied Methods in SWK Research": [
+                "LV",
+                "CORE"
+            ],
+            "Writing Seminar": [
+                "NULL",
+                "NULL"
+            ],
+            "SWK 6001 Field Planning Seminar": [
+                "PRACTICAL",
+                "NULL"
+            ]
+        },
+        "gender": "M"
+    },
+    "Women or LOL Spring Starters - Sem 4, 2023 starters - Section 1": {
+        "other name": "LOL Spring 2023 starters - Section 1 (Semester 4, Year 0)",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Spring Starters",
+        "courses": {
+            "SWK 6014 Advanced Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6210 Advanced Policy Advocacy": [
+                "ASYNC",
+                "CORE"
+            ],
+            "SWK 6694 General Studies in Addictions": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6901 Integrative Thesis/Capstone": [
+                "NULL",
+                "NULL"
+            ]
+        },
+        "gender": "F"
+    },
+    "Women or LOL Spring Starters - Sem 4, 2023 starters - Section 2": {
+        "other name": "LOL Spring 2023 starters - Section 2 (Semester 4, Year 0)",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Spring Starters",
+        "courses": {
+            "SWK 6014 Advanced Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6210 Advanced Policy Advocacy": [
+                "ASYNC",
+                "CORE"
+            ],
+            "SWK 6694 General Studies in Addictions": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6901 Integrative Thesis/Capstone": [
+                "NULL",
+                "NULL"
+            ]
+        },
+        "gender": "F"
+    },
+    "Women or LOL Spring Starters - Sem 1, 2024 starters - Section 1": {
+        "other name": "LOL Spring 2024 starters - Section 1 (Semester 1, Year 0)",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Spring Starters",
+        "courses": {
+            "SWK 6003 Generalist Social Work Practice I": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6100 HBSE": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6135 Cultural Diversity": [
+                "ASYNC",
+                "CORE"
+            ],
+            "SWK 6702 Coping with Loss": [
+                "LV",
+                "CORE"
+            ]
+        },
+        "gender": "F"
+    },
+    "Women or LOL Spring Starters - Sem 1, 2024 starters - Section 2": {
+        "other name": "LOL Spring 2024 starters - Section 2 (Semester 1, Year 0)",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Spring Starters",
+        "courses": {
+            "SWK 6003 Generalist Social Work Practice I": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6100 HBSE": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6135 Cultural Diversity": [
+                "ASYNC",
+                "CORE"
+            ],
+            "SWK 6702 Coping with Loss": [
+                "LV",
+                "CORE"
+            ]
+        },
+        "gender": "F"
+    },
+    "Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 1": {
+        "other name": "Men Summer 2022 starters - Section 1 (Semester 6, Year 0) Leadership",
+        "max_days_of_classes_per_Week": 1,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Men Summer Starters - Leadership",
+        "courses": {
+            "SWK 6014 Advanced Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6901 Integrative Thesis/Capstone": [
+                "NULL",
+                "NULL"
+            ],
+            "SWK 6536C Advanced Field Work II (300 hrs)": [
+                "PRACTICAL",
+                "NULL"
+            ],
+            "SWK 6685 Trauma": [
+                "LV",
+                "CORE"
+            ]
+        },
+        "gender": "M"
+    },
+    "Men Summer Starters - Leadershi - Sem 6, 2022 starters - Section 2": {
+        "other name": "Men Summer 2022 starters - Section 2 (Semester 6, Year 0) Leadership",
+        "max_days_of_classes_per_Week": 1,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Men Summer Starters - Leadership",
+        "courses": {
+            "SWK 6014 Advanced Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6901 Integrative Thesis/Capstone": [
+                "NULL",
+                "NULL"
+            ],
+            "SWK 6536C Advanced Field Work II (300 hrs)": [
+                "PRACTICAL",
+                "NULL"
+            ],
+            "SWK 6685 Trauma": [
+                "LV",
+                "CORE"
+            ]
+        },
+        "gender": "M"
+    },
+    "Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 1": {
+        "other name": "Men Summer 2023 starters - Section 1 (Semester 3, Year 0) Leadership",
+        "max_days_of_classes_per_Week": 1,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Men Summer Starters - Leadership",
+        "courses": {
+            "SWK 6004 Generalist Social Work Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6702 Coping with Loss": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6532C Generalist Field Work II (300 hrs)": [
+                "PRACTICAL",
+                "NULL"
+            ]
+        },
+        "gender": "M"
+    },
+    "Men Summer Starters - Leadershi - Sem 3, 2023 starters - Section 2": {
+        "other name": "Men Summer 2023 starters - Section 2 (Semester 3, Year 0) Leadership",
+        "max_days_of_classes_per_Week": 1,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [],
+            "Wednesday": [],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Men Summer Starters - Leadership",
+        "courses": {
+            "SWK 6004 Generalist Social Work Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6702 Coping with Loss": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6532C Generalist Field Work II (300 hrs)": [
+                "PRACTICAL",
+                "NULL"
+            ]
+        },
+        "gender": "M"
+    },
+    "Women or LOL Fall starters - Pa - Sem 5, 2022 starters - Section 1": {
+        "other name": "MSW LOL Fall 2022 starters (Semester 5, Year 0) Online Wednesday PART TIME",
+        "max_days_of_classes_per_Week": 1,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Fall starters - Part Time",
+        "courses": {
+            "SWK 6014 Advanced Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6685 Trauma": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6901 Integrative Thesis/Capstone": [
+                "NULL",
+                "NULL"
+            ],
+            "SWK 6536 Advanced Practicum II (300 hrs)": [
+                "PRACTICAL",
+                "NULL"
+            ]
+        },
+        "gender": "F"
+    },
+    "Women or LOL Fall starters - Pa - Sem 2, 2023 starters - Section 1": {
+        "other name": "MSW LOL Fall 2023 starters (Semester 2, Year 0) Online Wednesday PART TIME",
+        "max_days_of_classes_per_Week": 1,
+        "Available Class timings": {
+            "Sunday": [],
+            "Monday": [],
+            "Tuesday": [],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Fall starters - Part Time",
+        "courses": {
+            "SWK 6004 Generalist Social Work Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6132 Philosophical & Ethical Foundations of SWK": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6135 Cultural Diversity": [
+                "ASYNC",
+                "CORE"
+            ],
+            "SWK 6532 Generalist Practicum II (300 hrs)": [
+                "PRACTICAL",
+                "NULL"
+            ]
+        },
+        "gender": "F"
+    },
+    "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 1": {
+        "other name": "MSW LOL Fall 2023 starters (Semester 2, Year 0) Online Sunday 1",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Fall starters",
+        "courses": {
+            "SWK 6004 Generalist Social Work Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6201 Social Welfare and Social Change": [
+                "ASYNC",
+                "CORE"
+            ],
+            "SWK 6704 Social Work Practice with Children": [
+                "LV",
+                "Elective"
+            ],
+            "SWK 6823 Eating Disorders": [
+                "LV",
+                "Elective"
+            ],
+            "SWK 6402 Applied Methods in SWK Research": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6577 Perinatal/Postpartum Mental Health": [
+                "LV",
+                "Elective"
+            ]
+        },
+        "gender": "F"
+    },
+    "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 2": {
+        "other name": "MSW LOL Fall 2023 starters (Semester 2, Year 0) Online Sunday 2",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Fall starters",
+        "courses": {
+            "SWK 6004 Generalist Social Work Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6201 Social Welfare and Social Change": [
+                "ASYNC",
+                "CORE"
+            ],
+            "SWK 6704 Social Work Practice with Children": [
+                "LV",
+                "Elective"
+            ],
+            "SWK 6823 Eating Disorders": [
+                "LV",
+                "Elective"
+            ],
+            "SWK 6402 Applied Methods in SWK Research": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6577 Perinatal/Postpartum Mental Health": [
+                "LV",
+                "Elective"
+            ]
+        },
+        "gender": "F"
+    },
+    "Women or LOL Fall starters - On - Sem 2, 2023 starters - Section 3": {
+        "other name": "MSW LOL Fall 2023 starters (Semester 2, Year 0) Online Sunday 3",
+        "max_days_of_classes_per_Week": 2,
+        "Available Class timings": {
+            "Sunday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Monday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Tuesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Wednesday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Thursday": []
+        },
+        "Not available class timings": {
+            "Sunday": [
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ],
+            "Monday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Tuesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Wednesday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM"
+            ],
+            "Thursday": [
+                "10:00 AM - 12:00 PM",
+                "12:15 PM - 02:15 PM",
+                "06:00 PM - 08:00 PM",
+                "08:00 PM - 10:00 PM",
+                "08:15 PM - 10:15 PM"
+            ]
+        },
+        "excel_mapped_with": "Women or LOL Fall starters",
+        "courses": {
+            "SWK 6004 Generalist Social Work Practice II": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6201 Social Welfare and Social Change": [
+                "ASYNC",
+                "CORE"
+            ],
+            "SWK 6704 Social Work Practice with Children": [
+                "LV",
+                "Elective"
+            ],
+            "SWK 6823 Eating Disorders": [
+                "LV",
+                "Elective"
+            ],
+            "SWK 6402 Applied Methods in SWK Research": [
+                "LV",
+                "CORE"
+            ],
+            "SWK 6577 Perinatal/Postpartum Mental Health": [
+                "LV",
+                "Elective"
+            ]
+        },
+        "gender": "F"
+    }
+}

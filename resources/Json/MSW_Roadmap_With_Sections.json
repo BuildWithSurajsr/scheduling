@@ -1,0 +1,505 @@
+{
+    "Men Spring Starters": {
+        "gender": "M",
+        "sections": 2,
+        "semesters": 5,
+        "roadmap": {
+            "Sem 1, Spring 1": {
+                "SWK 6100 HBSE": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6402 Applied Methods in SWK Research": [
+                    "LV",
+                    "CORE"
+                ],
+                "Writing Seminar": [
+                    "NULL",
+                    "NULL"
+                ],
+                "SWK 6001 Field Planning Seminar": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 2, Summer 1": {
+                "SWK 6003 Generalist Social Work Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6704 Social Work Practice with Children": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6135 Cultural Diversity": [
+                    "ASYNC",
+                    "CORE"
+                ]
+            },
+            "Sem 3, Fall 1": {
+                "SWK 6004 Generalist Social Work Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6132 Philosophical & Ethical Foundations of SWK": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6201 Social Welfare and Social Change": [
+                    "ASYNC",
+                    "CORE"
+                ]
+            },
+            "Sem 4, Spring 2": {
+                "SWK 6013 Advanced Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6111 Psychosocial Pathology": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6702 Coping with Loss": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6685 Trauma": [
+                    "LV",
+                    "CORE"
+                ]
+            },
+            "Sem 5, Summer 2": {
+                "SWK 6014 Advanced Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6901 Integrative Thesis/Capstone": [
+                    "NULL",
+                    "NULL"
+                ],
+                "SWK 6210 Advanced Policy Advocacy": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6694 General Studies in Addictions": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)": [
+                    "LV",
+                    "CORE"
+                ]
+            }
+        }
+    },
+    "Women or LOL Spring Starters": {
+        "gender": "F",
+        "sections": 2,
+        "semesters": 4,
+        "roadmap": {
+            "Sem 1, Spring 1": {
+                "SWK 6003 Generalist Social Work Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6100 HBSE": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6135 Cultural Diversity": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6702 Coping with Loss": [
+                    "LV",
+                    "CORE"
+                ]
+            },
+            "Sem 2, Summer 1": {
+                "SWK 6004 Generalist Social Work Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6201 Social Welfare and Social Change": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6402 Applied Methods in SWK Research": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6704 Social Work Practice with Children": [
+                    "LV",
+                    "Elective"
+                ],
+                "SWK 6823 Eating Disorders": [
+                    "LV",
+                    "Elective"
+                ],
+                "SWK 6577 Perinatal/Postpartum Mental Health": [
+                    "LV",
+                    "Elective"
+                ]
+            },
+            "Sem 3, Fall 1": {
+                "SWK 6013 Advanced Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6132 Philosophical & Ethical Foundations of SWK": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6111 Psychosocial Pathology": [
+                    "HYBRID",
+                    "CORE"
+                ],
+                "SWK 6685 Trauma": [
+                    "LV",
+                    "CORE"
+                ]
+            },
+            "Sem 4, Spring 2": {
+                "SWK 6014 Advanced Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6210 Advanced Policy Advocacy": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6694 General Studies in Addictions": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6901 Integrative Thesis/Capstone": [
+                    "NULL",
+                    "NULL"
+                ]
+            }
+        }
+    },
+    "Men Summer Starters - Leadershi": {
+        "gender": "M",
+        "sections": 2,
+        "semesters": 7,
+        "roadmap": {
+            "Sem 1, Summer 1": {
+                "SWK 6100 HBSE": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6402 Applied Methods in SWK Research": [
+                    "LV",
+                    "CORE"
+                ],
+                "Writing Seminar": [
+                    "NULL",
+                    "NULL"
+                ],
+                "SWK 6001 Field Planning Seminar": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 2, Fall 1": {
+                "SWK 6003 Generalist Social Work Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6135 Cultural Diversity": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6531C Generalist Field Work I (300 hrs)": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 3, Spring 1": {
+                "SWK 6004 Generalist Social Work Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6702 Coping with Loss": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6532C Generalist Field Work II (300 hrs)": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 4, Summer 2": {
+                "SWK 6111 Psychosocial Pathology": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6132 Philosophical & Ethical Foundations of SWK": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6201 Social Welfare and Social Change": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6532E Generalist Field Work Extension": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 5, Fall 2": {
+                "SWK 6013 Advanced Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6535C Advanced Field Work I (300 hrs)": [
+                    "PRACTICAL",
+                    "NULL"
+                ],
+                "SWK 6704 Social Work Practice with Children": [
+                    "LV",
+                    "CORE"
+                ]
+            },
+            "Sem 6, Spring 2": {
+                "SWK 6014 Advanced Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6901 Integrative Thesis/Capstone": [
+                    "NULL",
+                    "NULL"
+                ],
+                "SWK 6536C Advanced Field Work II (300 hrs)": [
+                    "PRACTICAL",
+                    "NULL"
+                ],
+                "SWK 6685 Trauma": [
+                    "LV",
+                    "CORE"
+                ]
+            },
+            "Sem 7, Summer 3": {
+                "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6210 Advanced Policy Advocacy": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6694 General Studies in Addictions": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6536E Advanced Field Work Extension": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            }
+        }
+    },
+    "Women or LOL Fall starters - Pa": {
+        "gender": "F",
+        "sections": 1,
+        "semesters": 6,
+        "roadmap": {
+            "Sem 1, Fall 1": {
+                "SWK 6003 Generalist Social Work Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6531 Generalist Practicum I (300 hrs)": [
+                    "PRACTICAL",
+                    "NULL"
+                ],
+                "SWK 6100 HBSE": [
+                    "LV",
+                    "CORE"
+                ]
+            },
+            "Sem 2, Spring 1": {
+                "SWK 6004 Generalist Social Work Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6132 Philosophical & Ethical Foundations of SWK": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6135 Cultural Diversity": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6532 Generalist Practicum II (300 hrs)": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 3, Summer 1": {
+                "SWK 6111 Psychosocial Pathology": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6702 Coping with Loss": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6402 Applied Methods in SWK Research": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6534 Generalist Practicum Extension (.5 credits)": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 4, Fall 2": {
+                "SWK 6013 Advanced Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6201 Social Welfare and Social Change": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6577 Perinatal/Postpartum Mental Health": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6535 Advanced Practicum I (300 hrs)": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 5, Spring 2": {
+                "SWK 6014 Advanced Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6685 Trauma": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6901 Integrative Thesis/Capstone": [
+                    "NULL",
+                    "NULL"
+                ],
+                "SWK 6536 Advanced Practicum II (300 hrs)": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            },
+            "Sem 6, Summer 2": {
+                "SWK 6210 Advanced Policy Advocacy": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6694 General Studies in Addictions": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6538 Advanced Practicum Extension (.5 credits)": [
+                    "PRACTICAL",
+                    "NULL"
+                ]
+            }
+        }
+    },
+    "Women or LOL Fall starters - On": {
+        "gender": "F",
+        "sections": 3,
+        "semesters": 4,
+        "roadmap": {
+            "Sem 1, Fall 1": {
+                "SWK 6003 Generalist Social Work Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6100 HBSE": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6135 Cultural Diversity": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6702 Coping with Loss": [
+                    "LV",
+                    "CORE"
+                ]
+            },
+            "Sem 2, Spring 1": {
+                "SWK 6004 Generalist Social Work Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6201 Social Welfare and Social Change": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6704 Social Work Practice with Children": [
+                    "LV",
+                    "Elective"
+                ],
+                "SWK 6823 Eating Disorders": [
+                    "LV",
+                    "Elective"
+                ],
+                "SWK 6402 Applied Methods in SWK Research": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6577 Perinatal/Postpartum Mental Health": [
+                    "LV",
+                    "Elective"
+                ]
+            },
+            "Sem 3, Summer 1": {
+                "SWK 6013 Advanced Practice I": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6132 Philosophical & Ethical Foundations of SWK": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6111 Psychosocial Pathology": [
+                    "HYBRID",
+                    "CORE"
+                ],
+                "SWK 6685 Trauma": [
+                    "LV",
+                    "CORE"
+                ]
+            },
+            "Sem 4, Fall 2": {
+                "SWK 6014 Advanced Practice II": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6403 SW Practice & Evaluation Research (Formerly 6401)": [
+                    "LV",
+                    "CORE"
+                ],
+                "SWK 6210 Advanced Policy Advocacy": [
+                    "ASYNC",
+                    "CORE"
+                ],
+                "SWK 6694 General Studies in Addictions": [
+                    "LV",
+                    "CORE"
+                ]
+            }
+        }
+    }
+}
